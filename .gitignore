@@ -1,0 +1,7 @@
+config.ini
+venv/
+__pycache__/
+*.pyc
+SLM/
+*.bam
+*.bai
