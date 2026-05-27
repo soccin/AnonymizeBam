@@ -2,8 +2,8 @@
 #SBATCH -J AnonymizeBAM
 #SBATCH -o SLM/anonymizeBam.%j.out
 #SBATCH -c 2
-#SBATCH -t 2-00:00:00
-#SBATCH --partition cmobic_cpu,cmobic_pipeline,bic_devs
+#SBATCH -t 02:00:00
+#SBATCH --partition cmobic_cpu,cmobic_short,cpushort
 
 #
 # Anonymize BAM file using Slurm batch processing
